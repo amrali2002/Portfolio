@@ -1,13 +1,9 @@
 import {
   FaGithub,
-  FaTwitter,
   FaFacebookF,
   FaLinkedin,
-  FaYoutube,
-  FaTwitch,
   FaInstagram,
-  FaSnapchatGhost,
-  FaTiktok,
+  FaWhatsapp,
 } from "react-icons/fa";
 import { socialprofils } from "../content_option";
 
@@ -16,11 +12,7 @@ const ICON_MAPPING: Record<string, React.ComponentType<{ size?: number }>> = {
   github: FaGithub,
   instagram: FaInstagram,
   linkedin: FaLinkedin,
-  snapchat: FaSnapchatGhost,
-  tiktok: FaTiktok,
-  twitter: FaTwitter,
-  twitch: FaTwitch,
-  youtube: FaYoutube,
+  whatsapp: FaWhatsapp,
 };
 
 export default function SocialIcons() {
