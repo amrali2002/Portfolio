@@ -1,0 +1,51 @@
+PS F:\meeeeeeeeeeeeee\New folder\Amr> cd Amr
+cd : Cannot find path 'F:\meeeeeeeeeeeeee\New folder\Amr\Amr' because it does not exist.
+At line:1 char:1
++ cd Amr
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (F:\meeeeeeeeeeeeee\New folder\Amr\Amr:String) [Set-Location], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+ 
+PS F:\meeeeeeeeeeeeee\New folder\Amr> pnpm install
+Scope: all 9 workspace projects
+Lockfile is up to date, resolution step is skipped
+Packages: +483
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++  
+
+   ╭──────────────────────────────────────────╮
+   │                                          │
+   │   Update available! 10.32.1 → 10.33.0.   │
+   │   Changelog: https://pnpm.io/v/10.33.0   │
+   │     To update, run: pnpm add -g pnpm     │
+   │                                          │
+   ╰──────────────────────────────────────────╯
+
+ WARN  Tarball download average speed 16 KiB/s (size 17 KiB) is below 50 KiB/s: https://registry.npmjs.org/@tailwindcss/typography/-/typography-0.5.19.tgz (GET)
+Downloading react-icons@5.6.0: 22.42 MB/22.42 MB, done
+ WARN  GET https://registry.npmjs.org/mdurl/-/mdurl-2.0.0.tgz error (ECONNRESET). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz error (ECONNRESET). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/@orval/solid-start/-/solid-start-8.5.3.tgz error (ECONNRESET). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/drizzle-kit/-/drizzle-kit-0.31.9.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/@drizzle-team/brocli/-/brocli-0.10.2.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/esbuild-register/-/esbuild-register-3.6.0.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/tsconfck/-/tsconfck-3.1.6.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/typedoc-plugin-coverage/-/typedoc-plugin-coverage-4.0.2.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/typedoc-plugin-markdown/-/typedoc-plugin-markdown-4.10.0.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/drizzle-zod/-/drizzle-zod-0.8.3.tgz error (ETIMEDOUT). Will retry in 10 seconds. 2 retries left.
+ WARN  Tarball download average speed 2 KiB/s (size 4 KiB) is below 50 KiB/s: https://registry.npmjs.org/find-up/-/find-up-8.0.0.tgz (GET)
+ WARN  Tarball download average speed 3 KiB/s (size 13 KiB) is below 50 KiB/s: https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz (GET)
+ WARN  GET https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz error (ENOTFOUND). Will retry in 10 seconds. 2 retries left.
+ WARN  GET https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz error (ENOTFOUND). Will retry in 10 seconds. 2 retries left.
+Progress: resolved 483, reused 0, downloaded 483, added 483, done
+node_modules/.pnpm/esbuild@0.27.3/node_modules/esbuild: Running postinstall script, done in 11.4s
+
+devDependencies:
++ prettier 3.8.1
++ typescript 5.9.3
+
+. preinstall$ sh -c 'rm -f package-lock.json yarn.lock; case "$npm_config_user_agent" in pnpm/*) ;; *) echo "Use pnpm instead" >&2; exit 1 ;; esac'
+│ 'sh' is not recognized as an internal or external command,
+│ operable program or batch file.
+└─ Failed in 70ms at F:\meeeeeeeeeeeeee\New folder\Amr
+ ELIFECYCLE  Command failed with exit code 1.
