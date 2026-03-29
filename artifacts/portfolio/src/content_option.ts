@@ -131,8 +131,8 @@ export const dataportfolio = [
 ];
 
 export const contactConfig = {
-  YOUR_EMAIL: "name@domain.com",
-  YOUR_FONE: "(555)123-4567",
+  YOUR_EMAIL: "amralimohamed1211@gmail.com",
+  YOUR_FONE: "+968 7956 2153",
   description:
     "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vehicula eu nunc et sollicitudin. Cras pulvinar, nisi at imperdiet pharetra. ",
   YOUR_SERVICE_ID: "service_id",
@@ -145,5 +145,5 @@ export const socialprofils = {
   facebook: "https://facebook.com",
   linkedin: "https://linkedin.com",
   instagram: "https://instagram.com",
-  whatsapp: "https://wa.me/1234567890",
+  whatsapp: "https://wa.me/96879562153",
 };
