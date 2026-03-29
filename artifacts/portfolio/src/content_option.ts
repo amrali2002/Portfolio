@@ -142,8 +142,8 @@ export const contactConfig = {
 
 export const socialprofils = {
   github: "https://github.com",
-  facebook: "https://facebook.com",
-  linkedin: "https://linkedin.com",
-  instagram: "https://instagram.com",
+  facebook: "https://www.facebook.com/share/1CcY8rFdGC/?mibextid=wwXIfr",
+  linkedin: "https://www.linkedin.com/in/amr-ali-72313225b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  instagram: "https://www.instagram.com/3mr_3li_mhmd?igsh=c3l5emNlMWYxeDV1",
   whatsapp: "https://wa.me/96879562153",
 };
