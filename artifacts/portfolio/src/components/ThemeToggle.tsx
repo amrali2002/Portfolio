@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { WiDaySunny, WiMoonAltNew } from "react-icons/wi";
+import { FaMoon, FaSun } from "react-icons/fa";
 
 export default function ThemeToggle() {
   const [isDark, setIsDark] = useState(() => {
@@ -18,11 +18,17 @@ export default function ThemeToggle() {
 
   return (
     <button
-      className="theme-toggle"
+      className="theme-toggle-btn"
       onClick={() => setIsDark(!isDark)}
-      aria-label="Toggle theme"
+      aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      title={isDark ? "Light Mode" : "Dark Mode"}
     >
-      {isDark ? <WiDaySunny size={24} /> : <WiMoonAltNew size={24} />}
+      <span className="theme-toggle-icon">
+        {isDark ? <FaSun size={16} /> : <FaMoon size={16} />}
+      </span>
+      <span className="theme-toggle-label">
+        {isDark ? "Light" : "Dark"}
+      </span>
     </button>
   );
 }
