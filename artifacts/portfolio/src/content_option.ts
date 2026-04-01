@@ -13,60 +13,66 @@ export const introdata = {
     third: "I develop websites",
   },
   description:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum",
+    "I am a passionate Front-End Developer specializing in React.js. I build fast, responsive, and user-friendly web applications using modern technologies like JavaScript, Tailwind CSS, and Vite.",
   your_img_url: "/amr-photo.jpg",
 };
 
 export const dataabout = {
   title: "a bit about my self",
   aboutme:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis dolor id ligula semper elementum feugiat pretium nulla. Nunc non commodo dolor. Nunc mollis dignissim facilisis. Morbi ut magna ultricies.",
-};
-
-export const worktimeline = [
+    "I'm a passionate Front-End Developer with a strong focus on React.js. I enjoy building modern, responsive, and user-friendly web applications. I have experience working with HTML, CSS, JavaScript, and tools like Tailwind CSS and Vite. I'm always learning new technologies and improving my skills to create better digital experiences.",
+};export const worktimeline = [
   {
-    jobtitle: "Designer of week",
-    where: "YAdfi",
-    date: "2020",
+    jobtitle: "React Front-End Developer",
+    where: "Freelance & Personal Projects",
+    date: "2024 - Present",
   },
   {
-    jobtitle: "Designer of week",
-    where: "Jamalya",
-    date: "2019",
+    jobtitle: "Front-End Development Trainee",
+    where: "MEARN Stack Course (90 Hours)",
+    date: "2025",
   },
   {
-    jobtitle: "Designer of week",
-    where: "ALquds",
-    date: "2019",
+    jobtitle: "Junior Web Developer",
+    where: "Self Learning & Practice",
+    date: "2023 - 2024",
   },
 ];
 
 export const skills = [
-  { name: "Python", value: 90 },
-  { name: "Django", value: 85 },
-  { name: "Javascript", value: 80 },
-  { name: "React", value: 60 },
+  { name: "Html", value: 100 },
+  { name: "Css / Tailwind", value: 100 },
+  { name: "JavaScript (ES6+)", value: 90 },
+    { name: "React.js", value: 80 },
   { name: "jQuery", value: 85 },
+     { name: "Node.js", value: 60 },
+    { name: "TypeScript", value: 85 },
+        { name: "Express", value: 70},
+     { name: "MongoDB", value: 85 },
+    { name: "Next.js", value: 85 },
+
+  { name: "Git & GitHub", value: 85 },
+
 ];
 
-export const services = [
+export const services =   [
   {
-    title: "UI & UX Design",
+    title: "Front-End Development",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+      "I build modern, responsive, and high-performance web applications using React.js, JavaScript, and Tailwind CSS.",
   },
   {
-    title: "Mobile Apps",
+    title: "React Applications",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+      "I develop dynamic and scalable user interfaces with React, focusing on clean code and performance.",
   },
   {
-    title: "Wordpress Design",
+    title: "Responsive Web Design",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+      "I create mobile-friendly and visually appealing websites that work seamlessly across all devices.",
   },
 ];
-
+ 
 const project1 = {
   img: "/project1.png",
   description: "Business Solutions - A modern business website.",
